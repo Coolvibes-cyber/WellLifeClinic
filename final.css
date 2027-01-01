@@ -275,7 +275,7 @@ opacity: 1;
     color: #272525;
     margin-bottom: 25px;
 }
-#appointmentForm{
+#appointment-Form{
     max-width: 600px;
      margin: 30px auto;
     padding: 30px;
@@ -284,21 +284,21 @@ opacity: 1;
     box-shadow: 0 4px 15px;
     text-align: left;
 }
-#appointmentForm label{
+#appointment-Form label{
     display: block;
     margin-bottom: 8px;
     color: #003366;
     font-weight: bold;
 }
-#appointmentForm input{
+#appointment-Form input{
     padding: 15px;
     width: 80%;
     border-radius: 5px;
     margin-bottom: 10px;
     border: 1px solid #ccc;
 }
-#appointmentForm input:focus,
-#appointmentForm select:focus{
+#appointment-Form input:focus,
+#appointment-Form select:focus{
     outline: none;
     border-color: #00b;
 }
